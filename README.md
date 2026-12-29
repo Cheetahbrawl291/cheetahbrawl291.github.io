@@ -1,8 +1,14 @@
 # Cheetahbrawl291.github.io
-Rules:
-No Swear words
-be polite
-if you want to Contact me go to Contact Project (Not yet available)
-do not spam Projects
-Thank you! :D
 
+Official website of Cheetahbrawl291.
+
+
+## Socials
+- Discord: https://discord.com/users/1496675995271561236
+- YouTube: https://www.youtube.com/@CheetahTheGamer
+- Scratch: https://scratch.mit.edu/users/SugarCookie291/
+
+## Rules
+- No swear words
+- Be polite
+- No spamming projects
